@@ -8,3 +8,12 @@
 102	990	7939304117775455	CMakeFiles/task_2.dir/model/Menu.cpp.obj	d259b3ecd051d83c
 199	2200	7939304129734102	CMakeFiles/task_2.dir/simulation/Cafe.cpp.obj	2190ab067eb3285e
 2200	2992	7939304137714700	task_2.exe	e567c974317f3ceb
+77	567	7939310701474529	CMakeFiles/task_2.dir/actors/Customer.cpp.obj	7f6edcd935577bfc
+57	577	7939310701582037	CMakeFiles/task_2.dir/model/Order.cpp.obj	b182deea8efd277f
+94	599	7939310701817148	CMakeFiles/task_2.dir/actors/Chef.cpp.obj	a1ea4853203085a3
+66	616	7939310701978746	CMakeFiles/task_2.dir/strategy/Strategy.cpp.obj	219ba854ff690e3a
+47	698	7939310702796781	CMakeFiles/task_2.dir/main.cpp.obj	596bf420a2917891
+112	1559	7939310711354468	CMakeFiles/task_2.dir/simulation/Cafe.cpp.obj	2190ab067eb3285e
+1559	1928	7939310715056434	task_2.exe	e567c974317f3ceb
+46	1809	7939314135869800	CMakeFiles/task_2.dir/main.cpp.obj	596bf420a2917891
+1811	2210	7939314139840584	task_2.exe	e567c974317f3ceb

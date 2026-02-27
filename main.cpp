@@ -2,8 +2,15 @@
 #include <iostream>
 #include <cstdlib>
 #include <ctime>
+#ifdef _WIN32
+#include <windows.h>
+#endif
 
 int main() {
+#ifdef _WIN32
+    SetConsoleOutputCP(65001);
+    SetConsoleCP(65001);
+#endif
     std::cout << "==============================\n"
               << "   Симуляция кафе\n"
               << "==============================\n\n";
