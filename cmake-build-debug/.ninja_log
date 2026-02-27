@@ -1,0 +1,10 @@
+# ninja log v5
+117	853	7939304116383663	CMakeFiles/task_2.dir/model/Order.cpp.obj	b182deea8efd277f
+152	858	7939304116383663	CMakeFiles/task_2.dir/actors/Customer.cpp.obj	7f6edcd935577bfc
+87	860	7939304116383663	CMakeFiles/task_2.dir/model/Dish.cpp.obj	240d5c5e4f596592
+174	862	7939304116403700	CMakeFiles/task_2.dir/actors/Chef.cpp.obj	a1ea4853203085a3
+135	864	7939304116464652	CMakeFiles/task_2.dir/strategy/Strategy.cpp.obj	219ba854ff690e3a
+74	937	7939304117237512	CMakeFiles/task_2.dir/main.cpp.obj	596bf420a2917891
+102	990	7939304117775455	CMakeFiles/task_2.dir/model/Menu.cpp.obj	d259b3ecd051d83c
+199	2200	7939304129734102	CMakeFiles/task_2.dir/simulation/Cafe.cpp.obj	2190ab067eb3285e
+2200	2992	7939304137714700	task_2.exe	e567c974317f3ceb
