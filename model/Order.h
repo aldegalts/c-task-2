@@ -1,4 +1,5 @@
 #pragma once
+
 #include "model/Dish.h"
 #include <vector>
 #include <memory>
@@ -13,19 +14,23 @@ enum class OrderStatus {
 
 class Order {
     std::vector<std::shared_ptr<Dish>> dishes;
-    OrderStatus status    = OrderStatus::WAITING;
-    int totalPrepTime     = 0;
+    OrderStatus status = OrderStatus::WAITING;
+    int totalPrepTime = 0;
 
 public:
     void addDish(std::shared_ptr<Dish> dish);
 
-    int    getTotalPrepTime()       const;
-    double getTotalPrice()          const;
+    int getTotalPrepTime() const;
+
+    double getTotalPrice() const;
+
     double getTotalIngredientCost() const;
 
     OrderStatus getStatus() const;
-    void        setStatus(OrderStatus s);
 
-    const std::vector<std::shared_ptr<Dish>>& getDishes() const;
+    void setStatus(OrderStatus s);
+
+    const std::vector<std::shared_ptr<Dish>> &getDishes() const;
+
     bool isEmpty() const;
 };
